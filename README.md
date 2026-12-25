@@ -1,12 +1,16 @@
 # Sales Dashboard
 
-See sales by day, product and region. Open a CSV file or explore the sample data. Files stay in the browser and are never uploaded.
+Record orders and see sales by day, product and region. Orders are kept in a database inside the browser (IndexedDB), so nothing is uploaded and no account is needed.
 
 Live demo: https://aashishlamaz.github.io/portfolio/sales-dashboard/
 
-## Your sales file
+## What you can do
 
-The first row needs `date` (like `2026-12-25`) and `amount`. The columns `product`, `region` and `units` are optional.
+- Add, edit, delete, search and sort orders
+- Track paid, pending and cancelled orders
+- Import a CSV file, and download all orders as a backup
+
+A CSV file needs `date` (like `2026-12-25`) and `amount` in its first row. The columns `number`, `customer`, `product`, `region`, `units` and `status` are optional.
 
 ## Run it
 

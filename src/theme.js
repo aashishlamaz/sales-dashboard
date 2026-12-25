@@ -1,6 +1,7 @@
 import { extendTheme } from "@chakra-ui/react";
 
 export const BRAND = "#2563eb";
+export const MUTED = "#475569";
 
 export default extendTheme({
   fonts: {
